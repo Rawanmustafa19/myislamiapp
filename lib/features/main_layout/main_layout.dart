@@ -73,7 +73,7 @@ class _MainLayoutState extends State<MainLayout> {
             color: ColorsManager.black.withOpacity(0.6),
           borderRadius: BorderRadius.circular(16)
         ),
-        child: ImageIcon(AssetImage(IconAssets.time))) : ImageIcon(
+        child: ImageIcon(AssetImage(icon))) : ImageIcon(
         AssetImage(icon));
 
   }
